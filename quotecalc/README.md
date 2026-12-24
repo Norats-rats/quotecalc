@@ -1,19 +1,36 @@
-# React + Vite
+# Quote Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A small React web app for building and saving product quotes. Prices are shown in Philippine pesos (PHP).
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Browse and filter 30 products, with up to 25 products per page.
+- Adjust quantities in increments of 1 or 10.
+- Get a 10% discount on a product line when its quantity is 100 or more.
+- Review quote totals and save quotes in the browser.
+- View saved quotes from the same browser.
 
-## React Compiler
+## Run locally
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+Requires Node.js and npm.
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+```sh
+npm install
+npm run dev
+```
 
-## Expanding the Oxlint configuration
+Open the local URL printed by Vite.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Scripts
+
+```sh
+npm run build    # Create a production build
+npm run preview  # Preview the production build
+npm run lint     # Run Oxlint
+```
+
+Saved quotes use browser `localStorage` and are not synced between devices.
+
+## Illustrations
+
+Product illustrations are from [Irasutoya](https://www.irasutoya.com/), credited to Takashi Mifune. Six illustrations are reused across the catalog. Review the [Irasutoya usage terms](https://www.irasutoya.com/p/terms.html) before redistributing or using the app commercially.
