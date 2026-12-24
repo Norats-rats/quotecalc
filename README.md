@@ -11,7 +11,7 @@ A small React web app for building and saving product quotes. Prices are shown i
 - View saved quotes from the same browser.
 
 ## locally run manual I
-##                    V 
+
 
 Requires Node.js and npm.
 
